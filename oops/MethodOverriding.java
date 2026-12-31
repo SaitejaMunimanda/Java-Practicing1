@@ -16,6 +16,5 @@ public class MethodOverriding {
     public static void main(String[] args) {
         Dog obj = new Dog();
         obj.sound();
-        
     }
 }
